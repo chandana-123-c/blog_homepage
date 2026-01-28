@@ -1,0 +1,77 @@
+/* 
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #555;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Main content */
+main {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Blog cards */
+.card {
+    background-color: white;
+    width: 250px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    position: relative;
+}
+
+/* Images */
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+/* Card text */
+.card h2 {
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* Link */
+.card a {
+    text-decoration: none;
+    color: blue;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
